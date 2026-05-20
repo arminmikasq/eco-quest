@@ -8,7 +8,7 @@ A gamified sustainability platform where users complete eco-challenges, track th
 
 | | |
 |---|---|
-| **App** | https://eco-quest-app.vercel.app |
+| **App** | https://eco-quest-app-mocha.vercel.app |
 | **Repo** | https://github.com/arminmikasq/eco-quest |
 | **Network** | Mock mode (no real blockchain) |
 
@@ -134,7 +134,7 @@ Reward         → id, title, pointsCost, category, partner, available
 
 | Platform | Service | URL |
 |----------|---------|-----|
-| **Vercel** | Hosting | eco-quest-app.vercel.app |
+| **Vercel** | Hosting | eco-quest-app-mocha.vercel.app |
 | **GitHub** | Source | arminmikasq/eco-quest |
 | **Next.js** | Framework | v14 App Router |
 
